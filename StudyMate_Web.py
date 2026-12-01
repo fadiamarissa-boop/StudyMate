@@ -1,17 +1,4 @@
-import streamlit as st
-
-# ==================================
-# STUDYMATE - PENGATUR JADWAL BELAJAR
-# Versi website menggunakan Streamlit
-# ==================================
-
-st.set_page_config(
-    page_title="StudyMate",
-    page_icon="📚",
-    layout="centered"
-)
-
-# Menyimpan data selama aplikasi berjalan
+si berjalan
 if "pelajaran" not in st.session_state:
     st.session_state.pelajaran = []
 
